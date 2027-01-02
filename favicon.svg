@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Harbour Finish Sydney">
+  <rect width="64" height="64" rx="16" fill="#0A4D62"/>
+  <path d="M8 40c8-8 16-8 24 0s16 8 24 0v12H8z" fill="#1AA6C1"/>
+  <path d="M8 46c8-6 16-6 24 0s16 6 24 0v10H8z" fill="#F3FAFB"/>
+  <circle cx="46" cy="18" r="6" fill="#E0A825"/>
+</svg>
